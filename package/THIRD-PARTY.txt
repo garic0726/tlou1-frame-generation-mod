@@ -1,0 +1,44 @@
+WHAT IS OURS, AND WHAT IS NOT
+
+Ours: amd_fidelityfx_dx12.dll in this package, the installer and the texts. Nothing else is in the
+package.
+
+Not ours, not part of this project, and not in this package:
+  - NVIDIA's Streamline and DLSS files (sl.*.dll, nvngx_*.dll). They come from NVIDIA's official
+    page only, https://github.com/NVIDIA-RTX/Streamline/releases, under NVIDIA's terms: you download
+    them there, or the installer does when you say yes. What it downloads itself it checks: only
+    exactly the file NVIDIA released is used. When there is a newer one it asks before it updates
+    them. Files you put there yourself, of whatever version, are your own affair: it does not check,
+    replace or delete them. It changes none.
+  - AMD's FidelityFX library. The one Steam delivered with the game is used; it is kept beside ours
+    under another name, unchanged.
+  - The game and all that belongs to it.
+Their licences are their owners', and nothing here gives you any right to them.
+
+NVIDIA, DLSS, Streamline, Reflex and GeForce RTX are trademarks of NVIDIA Corporation; AMD,
+FidelityFX and FSR of Advanced Micro Devices, Inc.; The Last of Us of Sony Interactive Entertainment.
+They are named only to say what this works with. None of these companies made, checked or supports
+this.
+
+What our module was built with: the open interface files (headers) of NVIDIA Streamline, which are
+under the MIT licence:
+
+  Copyright (c) 2022-2025 NVIDIA CORPORATION. All rights reserved
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
