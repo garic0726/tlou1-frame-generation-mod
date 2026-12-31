@@ -2,6 +2,8 @@
 
 Adds NVIDIA DLSS Frame Generation (RTX 40, 50), AMD FSR 3.1 Frame Generation together with DLSS (meant for every RTX), NVIDIA Reflex and DLAA to the game's own Display menu.
 
+![The game's Display menu with the rows Frame Generation Type, Frame Multiplier and DLSS Model](images/display-menu.jpg)
+
 **Beta 0.9.0.** For version 1.1.5 of the game on Steam only. Tried on one computer: GeForce RTX 5070 Ti Laptop, Windows 11, 4K 120 Hz. RTX 20, 30 and 40 cards have not been tried yet.
 
 How to install and use it: [package/README.txt](package/README.txt).
@@ -32,6 +34,6 @@ Needed: Windows, Visual Studio with the C++ tools and a Windows 10 or 11 SDK (`f
 The code, the installer, the translations and this page were written by an AI (Claude), as the author asked for them. The author decided what it does and how it behaves, and tried it in the game.
 
 ## Licence
-Our own part is under the [MIT licence](LICENSE). Nothing of NVIDIA, AMD or the game is in here; see [THIRD-PARTY.txt](THIRD-PARTY.txt). NVIDIA, DLSS, Streamline, Reflex and GeForce RTX are trademarks of NVIDIA Corporation; AMD and FSR of Advanced Micro Devices, Inc.; The Last of Us of Sony Interactive Entertainment. None of them made, checked or supports this.
+Our own part is under the [MIT licence](LICENSE). Nothing of NVIDIA, AMD or the game is in here, except for the game's menu in the screenshot; see [THIRD-PARTY.txt](THIRD-PARTY.txt). NVIDIA, DLSS, Streamline, Reflex and GeForce RTX are trademarks of NVIDIA Corporation; AMD and FSR of Advanced Micro Devices, Inc.; The Last of Us of Sony Interactive Entertainment. None of them made, checked or supports this.
 
 The game's licence (PlayStation software terms, 1.4) does not allow changes to the game or mods without permission. Whether you use this is your own decision.
